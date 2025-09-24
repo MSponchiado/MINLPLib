@@ -1,4 +1,4 @@
-# Conversor de instâncias de problemas em formato AMPL para Codificação Ternária + Funções de Avaliação em C
+# Conversor AMPL para Codificação Ternária + Funções de Avaliação em C
 
 Este projeto é um conjunto de ferramentas para analisar e converter modelos de otimização matemática escritos na linguagem AMPL. O objetivo principal é transformar problemas de Otimização Não Linear com Restrições (MINLP), especialmente do benchmark MINLPLib, em duas representações distintas:
 
